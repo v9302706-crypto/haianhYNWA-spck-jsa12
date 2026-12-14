@@ -1,0 +1,100 @@
+# ============================================================
+# Tài liệu – không đưa lên Git
+# ============================================================
+
+# Markdown (README, ghi chú, tài liệu thiết kế...)
+*.md
+*.mdx
+
+# Microsoft Word
+*.doc
+*.docx
+*.docm
+*.dot
+*.dotx
+*.dotm
+~$*
+
+# Định dạng văn bản khác
+*.rtf
+*.odt
+*.pdf
+
+# ============================================================
+# File cấu hình, khóa và dữ liệu nhạy cảm
+# ============================================================
+
+# Biến môi trường (giữ lại file mẫu .env.example)
+.env
+.env.*
+!.env.example
+
+# Chứng chỉ, khóa riêng
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Tài khoản dịch vụ / thư mục bí mật
+secrets/
+credentials/
+serviceAccount*.json
+service-account*.json
+*firebase-adminsdk*.json
+
+# Firebase local / log
+.firebase/
+.firebaserc
+firebase-debug.log
+firebase-debug.*.log
+
+# Bạn có thể bỏ dấu # ở dòng dưới nếu muốn giữ cấu hình Firebase
+# ở máy và không đưa file này lên Git:
+# firebase-config.js
+
+# Cơ sở dữ liệu / file dump local
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.mdb
+*.accdb
+
+# ============================================================
+# Phụ thuộc, build và log
+# ============================================================
+
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================================
+# IDE và hệ điều hành
+# ============================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Ghi chú:
+# - Ở trên *.md đang bỏ qua TẤT CẢ file Markdown, kể cả README.md.
+#   Nếu muốn đưa README.md lên Git, thêm dòng sau vào cuối file:
+#   !README.md
+# - File js/firebase-config.js vẫn được giữ để trang web chạy được.
+#   Nếu muốn ẩn file này, bỏ dấu # ở dòng "firebase-config.js" phía trên.
+# ============================================================
